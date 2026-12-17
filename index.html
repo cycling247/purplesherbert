@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purple Sherbert — Names for new companies</title>
+<meta name="description" content="Purple Sherbert names companies, products and brands. A short, focused process that ends with a name you can own: domain checked, trademark screened, ready to launch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Purple Sherbert — Names for new companies">
+<meta property="og:description" content="A name you can own. Domain checked, trademark screened, ready to launch.">
+<meta property="og:url" content="https://www.purplesherbert.com/">
+<meta property="og:image" content="https://www.purplesherbert.com/images/og-image.webp">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- PLACEHOLDER FONTS: swap when the design arrives. Keep three jobs: headline / body / mono. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+  /* PLACEHOLDER PALETTE: values are provisional until the design arrives.
+     Change the hex values here only; every section reads from these variables. */
+  :root {
+    --primary: #4B2A6B;        /* deep purple: hero, primary buttons, signup box */
+    --secondary: #7A5A99;      /* mid purple: announcement bar, "why" band */
+    --bg: #FBF7F4;             /* page background */
+    --soft: #F6E3DA;           /* sherbert tint: soft sections, tiles, chips */
+    --ink: #1A1420;            /* headings, accents */
+    --body: #4E4756;           /* body text */
+    --white: #FFFFFF;          /* cards */
+    --rule: #E4DCE3;           /* hairline borders */
+    --on-primary: #E6DAF0;     /* body text on --primary */
+    --on-primary-accent: #F4B9A0; /* eyebrows/outlines on --primary */
+    --font-head: 'Fraunces', Georgia, serif;
+    --font-body: Inter, system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --wrap: 1280px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  a { color: var(--primary); }
+  a:hover { color: var(--ink); }
+  :focus-visible { outline: 3px solid var(--secondary); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: 32px; padding-right: 32px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 16px; z-index: 10; background: var(--white); padding: 10px 16px; }
+
+  .eyebrow { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary); }
+  h1, h2 { font-family: var(--font-head); font-weight: 700; margin: 0; }
+  .btn { min-height: 52px; padding: 0 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; font: inherit; font-weight: 700; font-size: 16px; text-decoration: none; cursor: pointer; border: 0; }
+  .btn-sm { min-height: 44px; padding: 0 18px; font-size: 14px; }
+  .btn-primary { background: var(--primary); color: var(--bg); }
+  .btn-primary:hover { background: var(--ink); color: var(--bg); }
+  .btn-ink { background: var(--ink); color: var(--bg); }
+  .btn-ink:hover { background: var(--primary); color: var(--bg); }
+  .btn-light { background: var(--bg); color: var(--primary); }
+  .btn-light:hover { background: var(--white); color: var(--primary); }
+  .btn-ghost-light { background: transparent; color: var(--bg); border: 1px solid var(--on-primary-accent); font-weight: 600; }
+  .btn-ghost-light:hover { color: var(--white); border-color: var(--bg); }
+  .btn-outline { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
+  .btn-outline:hover { background: var(--primary); color: var(--bg); }
+
+  /* Announcement bar */
+  .announce { background: var(--secondary); color: var(--white); text-align: center; padding: 10px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+
+  /* Header */
+  .site-header { border-bottom: 1px solid var(--rule); }
+  .site-header .wrap { padding-top: 18px; padding-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .logo { font-family: var(--font-head); font-size: 26px; font-weight: 700; color: var(--ink); text-decoration: none; }
+  .logo img { height: 44px; width: auto; }
+  .main-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
+  .main-nav a { color: var(--ink); text-decoration: none; }
+  .main-nav a:hover { color: var(--primary); text-decoration: underline; }
+
+  /* Hero */
+  .hero { background: var(--primary); }
+  .hero .wrap { padding-top: 72px; padding-bottom: 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px; }
+  .hero-copy { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+  .hero .eyebrow { color: var(--on-primary-accent); }
+  .hero h1 { font-size: clamp(44px, 6vw, 84px); line-height: 0.98; letter-spacing: -0.01em; color: var(--bg); }
+  .hero p { margin: 0; font-size: 19px; line-height: 1.6; color: var(--on-primary); max-width: 560px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 14px; }
+  .hero-art { flex: 0 1 440px; min-width: 260px; display: flex; justify-content: center; }
+  .hero-art-inner { position: relative; width: 100%; max-width: 400px; aspect-ratio: 4 / 5; }
+  .hero-art-inner::before { content: ""; position: absolute; left: 28px; top: 28px; right: -20px; bottom: -20px; background: var(--secondary); border-radius: 28px; }
+  .hero-art-inner .art { position: relative; height: 100%; border-radius: 24px; background: var(--soft); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); }
+
+  /* Why band */
+  .why { background: var(--secondary); color: var(--white); }
+  .why .wrap { padding-top: 36px; padding-bottom: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+  .why-item { display: flex; gap: 14px; align-items: flex-start; }
+  .why-item svg { flex: none; }
+  .why-item strong { display: block; font-size: 17px; }
+  .why-item span { display: block; font-size: 15px; line-height: 1.5; color: #F1EAF6; margin-top: 4px; }
+
+  /* Process */
+  .process { padding-top: 88px; padding-bottom: 24px; }
+  .section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
+  .section-head .eyebrow { margin-bottom: 12px; }
+  .section-head h2 { font-size: clamp(34px, 4vw, 52px); line-height: 1.05; }
+  .section-head p { margin: 0; max-width: 420px; font-size: 15px; line-height: 1.6; color: var(--body); }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; }
+  .steps li { background: var(--white); border: 1px solid var(--rule); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+  .steps .num { font-family: var(--font-mono); font-size: 13px; color: var(--primary); }
+  .steps h3 { margin: 0; font-size: 19px; }
+  .steps p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--body); }
+
+  /* Packages */
+  .packages { padding-top: 72px; padding-bottom: 96px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 24px; }
+  .card { background: var(--white); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .card-media { position: relative; aspect-ratio: 16 / 9; background: var(--soft); display: flex; align-items: center; justify-content: center; }
+  .badge { position: absolute; left: 14px; top: 14px; display: inline-block; padding: 5px 10px; border-radius: 999px; font-size: 12px; }
+  .badge-open { background: var(--primary); color: var(--bg); font-weight: 700; }
+  .badge-soon { background: var(--white); color: var(--ink); border: 1px dashed #7B7182; font-weight: 600; }
+  .card-body { padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card-cat { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #6B6272; }
+  .card h3 { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.25; }
+  .card p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--body); flex: 1; }
+  .card ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; color: var(--body); }
+  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; }
+  .price { font-family: var(--font-mono); font-size: 15px; }
+
+  /* Featured work */
+  .featured { padding-bottom: 96px; }
+  .featured-box { background: var(--white); border: 1px solid var(--rule); border-radius: 24px; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+  .featured-art { flex: 1 1 480px; min-width: 0; aspect-ratio: 16 / 10; border-radius: 14px; background: var(--soft); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); }
+  .featured-copy { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+  .featured-copy h2 { font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; }
+  .featured-copy p { margin: 0; font-size: 17px; line-height: 1.6; color: var(--body); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips span { padding: 7px 12px; border-radius: 999px; background: var(--soft); color: var(--primary); font-size: 13px; font-weight: 600; }
+
+  /* About */
+  .about { background: var(--soft); }
+  .about .wrap { padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px; }
+  .about-art { flex: 0 1 380px; min-width: 240px; aspect-ratio: 1; border-radius: 24px; background: var(--white); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); }
+  .about-copy { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+  .about-copy h2 { font-size: clamp(34px, 4vw, 56px); line-height: 1.02; }
+  .about-copy p { margin: 0; font-size: 18px; line-height: 1.65; color: #3E3746; }
+
+  /* Signup */
+  .signup { padding-top: 96px; padding-bottom: 96px; }
+  .signup-box { background: var(--primary); color: var(--bg); border-radius: 24px; padding: 56px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; }
+  .signup-box > div { flex: 1 1 420px; min-width: 0; }
+  .signup-box h2 { margin-bottom: 10px; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; }
+  .signup-box p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--on-primary); }
+
+  /* Footer */
+  .site-footer { border-top: 1px solid var(--rule); }
+  .footer-top { padding-top: 48px; padding-bottom: 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
+  .footer-brand { display: flex; flex-direction: column; gap: 14px; max-width: 340px; }
+  .footer-brand p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--body); }
+  .footer-cols { display: flex; flex-wrap: wrap; gap: 56px; font-size: 14px; }
+  .footer-cols div { display: flex; flex-direction: column; gap: 10px; }
+  .footer-cols strong { color: var(--ink); }
+  .footer-cols a { color: var(--body); text-decoration: none; }
+  .footer-cols a:hover { color: var(--primary); text-decoration: underline; }
+  .footer-legal { padding-bottom: 32px; font-size: 13px; color: #6B6272; }
+
+  @media (max-width: 640px) {
+    .wrap { padding-left: 20px; padding-right: 20px; }
+    .main-nav { gap: 18px; }
+    .hero .wrap { padding-top: 48px; padding-bottom: 64px; gap: 40px; }
+    .hero-art-inner::before { left: 16px; top: 16px; right: -10px; bottom: -10px; }
+    .featured-box { padding: 24px; gap: 28px; }
+    .signup-box { padding: 36px 24px; }
+    .footer-cols { gap: 32px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">Now booking naming projects · Get in touch to hold a start date</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <!-- PLACEHOLDER LOGO: text wordmark until images/purple-sherbert-wordmark.png arrives -->
+    <a class="logo" href="#top" aria-label="Purple Sherbert home">Purple Sherbert</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#process">How it works</a>
+      <a href="#packages">Packages</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#signup">Start a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="eyebrow">Company naming · [TAGLINE]</div>
+        <h1>A name you can actually own.</h1>
+        <p>Purple Sherbert names new companies, products and brands. You get a shortlist that sounds right, with the domain checked and a trademark screen done, so you can launch on it.</p>
+        <div class="btn-row">
+          <a class="btn btn-light" href="#packages">See packages</a>
+          <a class="btn btn-ghost-light" href="#process">How it works</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-art-inner">
+          <!-- PLACEHOLDER: hero image or brand mark goes here (images/hero.webp) -->
+          <div class="art" aria-hidden="true">Hero art</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PURPLE SHERBERT -->
+  <section class="why" aria-label="Why Purple Sherbert">
+    <div class="wrap">
+      <div class="why-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F1EAF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h6"/></svg>
+        <div><strong>Names with a reason</strong><span>Every name on the shortlist comes with the thinking behind it.</span></div>
+      </div>
+      <div class="why-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F1EAF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <div><strong>Domain checked</strong><span>We look at what's actually available before a name reaches you.</span></div>
+      </div>
+      <div class="why-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F1EAF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <div><strong>Trademark screened</strong><span>A first-pass screen flags obvious conflicts early. [Confirm wording with your attorney.]</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">How it works</div>
+        <h2>Four steps to a name.</h2>
+      </div>
+      <p>[Timeline, e.g. "Most projects take two to three weeks from brief to final name."]</p>
+    </div>
+    <ol class="steps">
+      <li><span class="num">01</span><h3>Brief</h3><p>A short call about what you do, who it's for and the feeling the name should carry.</p></li>
+      <li><span class="num">02</span><h3>Explore</h3><p>We generate and sort a long list across several naming directions.</p></li>
+      <li><span class="num">03</span><h3>Shortlist</h3><p>You get a tight shortlist with rationale, domain options and a first trademark screen.</p></li>
+      <li><span class="num">04</span><h3>Decide</h3><p>One working session to pick, pressure-test and lock in the name.</p></li>
+    </ol>
+  </section>
+
+  <!-- PACKAGES -->
+  <section id="packages" class="packages wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Packages</div>
+        <h2>Pick your scope.</h2>
+      </div>
+      <p>Packages marked <b>Coming soon</b> aren't open yet. Tell us you want one and it moves up the list.</p>
+    </div>
+
+    <!--
+      PACKAGE CARDS
+      Each card has a badge:
+        Open        -> badge-open, a price, and a solid "Start this" button
+        Coming soon -> badge-soon, price "TBD", and an outlined "I want this" button
+      Each button is a mailto: link whose subject names the package.
+    -->
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-media"><span class="badge badge-open">Open</span></div>
+        <div class="card-body">
+          <div class="card-cat">Starter</div>
+          <h3>Name Sprint</h3>
+          <p>A fast round for a side project or product line.</p>
+          <ul><li>[N] name shortlist</li><li>Domain availability check</li></ul>
+          <div class="card-foot"><span class="price">[PRICE]</span><a class="btn btn-sm btn-ink" href="mailto:[EMAIL]?subject=Start%20a%20project%3A%20Name%20Sprint">Start this</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><span class="badge badge-open">Open</span></div>
+        <div class="card-body">
+          <div class="card-cat">Most popular</div>
+          <h3>Company Name</h3>
+          <p>The full process for a new company or rebrand.</p>
+          <ul><li>Brief call + [N] directions</li><li>Shortlist with rationale</li><li>Domain + first trademark screen</li></ul>
+          <div class="card-foot"><span class="price">[PRICE]</span><a class="btn btn-sm btn-ink" href="mailto:[EMAIL]?subject=Start%20a%20project%3A%20Company%20Name">Start this</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><span class="badge badge-soon">Coming soon</span></div>
+        <div class="card-body">
+          <div class="card-cat">Add-on</div>
+          <h3>Name + Identity Starter</h3>
+          <p>Your chosen name with a simple wordmark and colour starting point.</p>
+          <div class="card-foot"><span class="price">TBD</span><a class="btn btn-sm btn-outline" href="mailto:[EMAIL]?subject=I%20want%20this%3A%20Name%20%2B%20Identity%20Starter">I want this</a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FEATURED WORK -->
+  <section id="work" class="featured wrap" aria-labelledby="work-h">
+    <div class="featured-box">
+      <!-- PLACEHOLDER: case-study image (images/case-study.webp) -->
+      <div class="featured-art" aria-hidden="true">Case study image</div>
+      <div class="featured-copy">
+        <div class="eyebrow">Featured · [CLIENT]</div>
+        <h2 id="work-h">[Case study headline.]</h2>
+        <p>[Two or three sentences: what the company does, what they needed, the name we landed on and why it works.]</p>
+        <div class="chips"><span>[Industry]</span><span>[Package]</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="wrap">
+      <!-- PLACEHOLDER: photo or brand illustration (images/about.webp) -->
+      <div class="about-art" aria-hidden="true">About image</div>
+      <div class="about-copy">
+        <div class="eyebrow">Why "Purple Sherbert"?</div>
+        <h2>[About headline.]</h2>
+        <p>[The story behind the name and who's doing the naming.]</p>
+        <div><a class="btn btn-primary" href="#packages">See packages</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP / CALL TO ACTION -->
+  <section id="signup" class="signup wrap" aria-labelledby="signup-h">
+    <div class="signup-box">
+      <div>
+        <h2 id="signup-h">Got something that needs a name?</h2>
+        <p>Send a quick email with what you're building. We'll reply with fit, timing and next steps.</p>
+      </div>
+      <a class="btn btn-light" href="mailto:[EMAIL]?subject=New%20naming%20project">Start a project</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="logo" href="#top">Purple Sherbert</a>
+      <p>Names for new companies, products and brands. Trademark screens are a first pass, not legal advice.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <strong>Services</strong>
+        <a href="#process">How it works</a>
+        <a href="#packages">Packages</a>
+        <a href="#work">Work</a>
+      </div>
+      <div>
+        <strong>Help</strong>
+        <a href="mailto:[EMAIL]?subject=Question">Questions</a>
+        <a href="mailto:[EMAIL]">Contact</a>
+      </div>
+      <div>
+        <strong>Purple Sherbert</strong>
+        <a href="#about">About</a>
+        <a href="[INSTAGRAM LINK]">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-legal">© 2026 Purple Sherbert</div>
+</footer>
+</body>
+</html>
